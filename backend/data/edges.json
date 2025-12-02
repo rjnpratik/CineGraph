@@ -1,0 +1,17 @@
+[
+  { "source": "m1", "target": "p1", "type": "DIRECTED_BY" },
+  { "source": "m2", "target": "p1", "type": "DIRECTED_BY" },
+  { "source": "m3", "target": "p1", "type": "DIRECTED_BY" },
+  { "source": "m4", "target": "p1", "type": "DIRECTED_BY" },
+  { "source": "m5", "target": "p1", "type": "DIRECTED_BY" },
+  { "source": "m1", "target": "p2", "type": "ACTED_IN" },
+  { "source": "m6", "target": "p2", "type": "ACTED_IN" },
+  { "source": "m7", "target": "p2", "type": "ACTED_IN" },
+  { "source": "m8", "target": "p2", "type": "ACTED_IN" },
+  { "source": "m2", "target": "p3", "type": "ACTED_IN" },
+  { "source": "m4", "target": "p3", "type": "ACTED_IN" },
+  { "source": "m7", "target": "p4", "type": "DIRECTED_BY" },
+  { "source": "m8", "target": "p4", "type": "DIRECTED_BY" },
+  { "source": "m9", "target": "p5", "type": "ACTED_IN" },
+  { "source": "m10", "target": "p5", "type": "ACTED_IN" }
+]
